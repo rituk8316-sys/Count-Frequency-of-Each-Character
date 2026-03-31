@@ -1,2 +1,10 @@
 # Count-Frequency-of-Each-Character
 Count Frequency of Each Character solution 
+p : 1
+r : 2
+o : 1
+g : 2
+a : 1
+m : 2
+i : 1
+n : 1
